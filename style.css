@@ -1,0 +1,347 @@
+/* ========== 1. BASIC SETUP & GOOGLE FONT ========== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none; /* লিঙ্কগুলোর নিচের আন্ডারলাইন সরানোর জন্য */
+}
+
+ul {
+    list-style: none; /* মেন্যু আইটেমের বুলেট পয়েন্ট সরানোর জন্য */
+}
+
+
+/* ========== 2. NAVBAR STYLING ========== */
+.header {
+    background-color: #ffffff;
+    padding: 1rem 5%; /* উপরে-নিচে 1rem এবং ডানে-বামে 5% প্যাডিং */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* হালকা শ্যাডো */
+    position: sticky; /* স্ক্রল করার সময় ন্যাভবারটি উপরে আটকে থাকবে */
+    top: 0;
+    z-index: 100; /* অন্য সবকিছুর উপরে থাকবে */
+}
+
+.navbar {
+    display: flex; /* আইটেমগুলোকে এক লাইনে আনার জন্য */
+    justify-content: space-between; /* লোগোকে বামে এবং মেন্যুকে ডানে পাঠানোর জন্য */
+    align-items: center; /* আইটেমগুলোকে উল্লম্বভাবে মাঝখানে আনার জন্য */
+    max-width: 1200px; /* কন্টেন্টের সর্বোচ্চ প্রস্থ */
+    margin: 0 auto; /* কন্টেন্টকে মাঝখানে আনার জন্য */
+}
+
+.nav-logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #333;
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 2rem; /* মেন্যু আইটেমগুলোর মধ্যে ফাঁকা জায়গা */
+}
+
+.nav-link {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #555;
+    transition: color 0.3s ease; /* হোভার ইফেক্টের জন্য ট্রানজিশন */
+}
+
+.nav-link:hover {
+    color: #007BFF; /* হোভার করলে রঙ পরিবর্তন হবে */
+}
+
+/* Contact Us বাটনটির জন্য বিশেষ ডিজাইন */
+.nav-button {
+    background-color: #007BFF;
+    color: #ffffff;
+    padding: 0.5rem 1.5rem;
+    border-radius: 50px; /* বাটনটিকে গোলাকার করার জন্য */
+    transition: background-color 0.3s ease;
+}
+
+.nav-button:hover {
+    background-color: #0056b3;
+    color: #ffffff; /* হোভার করলে রঙ যেন সাদা থাকে */
+}
+/* ========== 3. HERO SECTION STYLING ========== */
+.hero-section {
+    background-color: #f8f9fa; /* হালকা ধূসর ব্যাকগ্রাউন্ড */
+    min-height: 90vh; /* সেকশনটির উচ্চতা স্ক্রিনের ৯০% হবে */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 0 5%;
+}
+
+.hero-content {
+    max-width: 800px; /* কন্টেন্টের সর্বোচ্চ প্রস্থ */
+}
+
+.hero-title {
+    font-size: 3.5rem; /* বড় শিরোনাম */
+    font-weight: 700;
+    color: #212529; /* গাঢ় রঙ */
+    line-height: 1.2;
+    margin-bottom: 1rem;
+}
+
+.hero-description {
+    font-size: 1.2rem;
+    color: #6c757d; /* হালকা রঙ */
+    margin-bottom: 2rem;
+}
+
+.hero-button {
+    background-color: #007BFF;
+    color: #ffffff;
+    padding: 1rem 2.5rem;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    display: inline-block; /* বাটনকে সঠিক প্যাডিং দেওয়ার জন্য */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hero-button:hover {
+    transform: translateY(-3px); /* হোভার করলে বাটনটি হালকা উপরে উঠবে */
+    box-shadow: 0 4px 15px rgba(0, 123, 255, 0.4); /* সুন্দর শ্যাডো ইফেক্ট */
+}
+/* ========== 4. SERVICES SECTION STYLING ========== */
+.services-section {
+    padding: 5rem 5%; /* সেকশনের উপরে-নিচে 5rem প্যাডিং */
+    background-color: #ffffff;
+}
+
+/* একটি সাধারণ কন্টেইনার ক্লাস যা আমরা বারবার ব্যবহার করতে পারি */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #212529;
+    margin-bottom: 1rem;
+}
+
+.section-subtitle {
+    font-size: 1.1rem;
+    color: #6c757d;
+    max-width: 600px;
+    margin: 0 auto 3rem auto; /* ডানে-বামে অটো মার্জিন দিয়ে মাঝখানে আনা হয়েছে */
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* তিনটি সমান কলামের একটি গ্রিড */
+    gap: 2rem; /* কার্ডগুলোর মধ্যে ফাঁকা জায়গা */
+}
+
+.service-card {
+    background-color: #f8f9fa;
+    padding: 2.5rem 2rem;
+    border-radius: 10px;
+    text-align: center;
+    border: 1px solid #e9ecef;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-10px); /* হোভার করলে কার্ডটি উপরে উঠবে */
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.card-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 1rem;
+    /* আইকন যোগ করার পর এই মার্জিনটি অ্যাডজাস্ট হতে পারে */
+}
+
+.card-description {
+    font-size: 1rem;
+    color: #555;
+}
+.card-icon {
+    margin-bottom: 1.5rem; /* আইকনের নিচে ফাঁকা জায়গা */
+}
+/* ========== 5. RESPONSIVE DESIGN (MEDIA QUERIES) ========== */
+
+/* ট্যাবলেট এবং ছোট ডেস্কটপের জন্য */
+@media (max-width: 992px) {
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr); /* তিনটি কলামের বদলে দুটি কলাম */
+    }
+
+    .hero-title {
+        font-size: 3rem;
+    }
+}
+
+/* শুধুমাত্র মোবাইলের জন্য */
+@media (max-width: 768px) {
+    .nav-menu {
+        display: none; /* আপাতত মেন্যুটি লুকিয়ে রাখা হলো, পরে হ্যামবার্গার মেন্যু যোগ করা হবে */
+    }
+
+    .hero-title {
+        font-size: 2.5rem;
+    }
+
+    .hero-description {
+        font-size: 1.1rem;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr; /* দুটি কলামের বদলে একটি কলাম */
+    }
+    
+    .section-title {
+        font-size: 2rem;
+    }
+        .portfolio-grid {
+        grid-template-columns: 1fr;
+    }
+}
+/* ========== 6. PORTFOLIO SECTION STYLING ========== */
+.portfolio-section {
+    padding: 5rem 5%;
+    background-color: #f8f9fa; /* হালকা ধূসর ব্যাকগ্রাউন্ড */
+}
+
+.portfolio-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2rem;
+}
+
+.portfolio-item {
+    position: relative; /* overlay-কে সঠিকভাবে পজিশন করার জন্য */
+    overflow: hidden; /* ছবির বাইরের অংশ কেটে ফেলার জন্য */
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.portfolio-image {
+    width: 100%;
+    height: 100%;
+    display: block; /* ছবির নিচের এক্সট্রা স্পেস দূর করার জন্য */
+    transition: transform 0.4s ease;
+}
+
+.portfolio-item:hover .portfolio-image {
+    transform: scale(1.1); /* হোভার করলে ছবিটি জুম হবে */
+}
+
+.portfolio-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.1));
+    color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end; /* কন্টেন্টকে নিচে পাঠানোর জন্য */
+    padding: 1.5rem;
+    opacity: 0; /* শুরুতে overlay দেখা যাবে না */
+    transition: opacity 0.4s ease;
+}
+
+.portfolio-item:hover .portfolio-overlay {
+    opacity: 1; /* হোভার করলে overlay দেখা যাবে */
+}
+
+.overlay-title {
+    font-size: 1.5rem;
+    margin-bottom: 0.25rem;
+    transform: translateY(20px); /* শুরুতে লেখাটি নিচে থাকবে */
+    transition: transform 0.4s ease;
+}
+
+.overlay-category {
+    font-size: 0.9rem;
+    transform: translateY(20px);
+    transition: transform 0.4s ease 0.1s; /* হালকা ডিলেসহ ট্রানজিশন */
+}
+
+.portfolio-item:hover .overlay-title,
+.portfolio-item:hover .overlay-category {
+    transform: translateY(0); /* হোভার করলে লেখাটি উপরে উঠে আসবে */
+}
+/* ========== 7. CONTACT SECTION STYLING ========== */
+.contact-section {
+    padding: 5rem 5%;
+    background-color: #ffffff;
+}
+
+.contact-form-container {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.contact-form .form-group {
+    margin-bottom: 1.5rem;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 1rem;
+    border: 1px solid #ced4da;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-family: 'Poppins', sans-serif;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #007BFF;
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.25);
+}
+
+.form-submit-button {
+    background-color: #007BFF;
+    color: #ffffff;
+    padding: 1rem 2.5rem;
+    border: none;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    cursor: pointer;
+    display: inline-block;
+    transition: background-color 0.3s ease;
+}
+
+.form-submit-button:hover {
+    background-color: #0056b3;
+}
+
+
+/* ========== 8. FOOTER STYLING ========== */
+.footer {
+    background-color: #212529; /* গাঢ় ব্যাকগ্রাউন্ড */
+    color: #adb5bd; /* হালকা টেক্সট */
+    padding: 2rem 5%;
+    text-align: center;
+}
